@@ -1,0 +1,91 @@
+.tabla {
+    position: relative; 
+    width: 500px;
+    height: 300px;
+    padding: 50px;
+    border: 8px solid black;
+
+    margin: auto; 
+    margin-top: 20px;
+
+    
+}
+.ven1{
+    position: absolute; 
+    z-index: 2;
+    top: 0px; 
+    left: 0px; 
+
+    width: 599px;
+    height: 60px;
+
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(0, 0, 0);
+    color: white;
+    padding: 0;
+}
+.texto1{
+    position: absolute; 
+
+    top: 5px; 
+    left: 10px;
+
+    width: 90%; 
+    height: auto;
+
+    color: rgb(0, 0, 0);
+    font-size: 11px;
+}
+.ven2{
+    position: absolute; 
+    z-index: 2;
+    top: 60px; 
+    left: 0px; 
+
+    width: 300px;
+    height: 60px;
+
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(0, 0, 0);
+    color: white;
+    padding: 0;
+}
+.texto2{
+    position: absolute; 
+
+    top: 5px; 
+    left: 10px;
+
+    width: 90%; 
+    height: auto;
+
+    color: rgb(0, 0, 0);
+    font-size: 11px;
+}
+.ven3{
+    position: absolute; 
+    z-index: 2;
+    top: 60px; 
+    right: 0px; 
+
+    width: 300px;
+    height: 60px;
+
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(0, 0, 0);
+    color: white;
+    padding: 0;
+}
+.texto3{
+    position: absolute; 
+
+    top: 5px; 
+    left: 10px;
+
+    width: 90%; 
+    height: auto;
+
+    color: rgb(0, 0, 0);
+    font-size: 11px;
+}
+
